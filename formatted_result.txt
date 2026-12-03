@@ -1,0 +1,6 @@
+-----Student personal information-----
+Name: ABCXYZ
+ID: 2510242
+Address: toa 8s3 vincom thu duc
+Age: 67
+Religion: gay
